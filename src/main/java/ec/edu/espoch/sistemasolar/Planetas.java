@@ -5,7 +5,7 @@
 package ec.edu.espoch.sistemasolar;
 
 public class Planetas {
-
+//atributos y metodos
     //atributos
     public String nombre;
     public int cantidadDeSatelites;
@@ -15,7 +15,7 @@ public class Planetas {
     public double distanciaMediaSol;
     public TipoPlaneta tipoPlaneta;
 
-//implemetar metodos y crear dos objetos
+
     //imprimir atributos
     public void imprimirPlanetas() {
 
@@ -36,10 +36,10 @@ public class Planetas {
     //Determinamos si un planeta del sistema solar se considera exterior.
 
     public boolean exterior() {
-        double distancia = 149597870;
+     
         boolean exterior;
-        double limiteSuperior = 3.4 * distancia;
-        double limiteInferior = 2.1 * distancia;
+        double limiteSuperior = 3.4 * distanciaMediaSol;
+        double limiteInferior = 2.1 * distanciaMediaSol;
         if (distanciaMediaSol >= limiteInferior && distanciaMediaSol <= limiteSuperior) {
             exterior = true;
 

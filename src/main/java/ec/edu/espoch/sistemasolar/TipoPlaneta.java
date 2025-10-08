@@ -9,5 +9,4 @@ public enum TipoPlaneta {
 GASEOSO,
 TERRETRE,
 ENANO
-    
 }

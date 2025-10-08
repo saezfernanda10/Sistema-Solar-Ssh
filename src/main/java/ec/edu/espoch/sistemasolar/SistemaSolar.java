@@ -13,7 +13,7 @@ public class SistemaSolar {
         planetaUno.masaKilogramos=9.4;
         planetaUno.volumenKlCubicos=5.6;
         planetaUno.diametro=348;
-        planetaUno.distanciaMediaSol=327;
+        planetaUno.distanciaMediaSol=149597870;
         planetaUno.tipoPlaneta=TipoPlaneta.TERRETRE;
         
         planetaUno.imprimirPlanetas();
@@ -26,13 +26,10 @@ public class SistemaSolar {
         planetaDos.masaKilogramos=7.2;
         planetaDos.volumenKlCubicos=4.8;
         planetaDos.diametro=219;
-        planetaDos.distanciaMediaSol=475;
+        planetaDos.distanciaMediaSol=149597870;
         planetaDos.tipoPlaneta=TipoPlaneta.GASEOSO;
         
         planetaDos.imprimirPlanetas();
-        planetaDos.imprimirLaDensidadCadaPlaneta();
-        
-        
-        
+        planetaDos.imprimirLaDensidadCadaPlaneta(); 
     }
 }
